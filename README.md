@@ -1,10 +1,10 @@
 # Letter to Your Future Self: One Crypto Lesson
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/competitions/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc)
-[![Prize $2](https://img.shields.io/badge/prize-%242-22c55e)](https://make.fun/competitions/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc)
-[![Entry fee $0](https://img.shields.io/badge/entry%20fee-%240-22c55e)](https://make.fun/competitions/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc)
+[![Letter to Your Future Self: One Crypto Lesson](https://make.fun/badge/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc.svg)](https://make.fun/bounty/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc)
+[![Rank](https://make.fun/badge/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc/finobug/crypto-letter-seed-phrase/rank.svg)](https://make.fun/bounty/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc)
+[![Reward](https://make.fun/badge/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc/finobug/crypto-letter-seed-phrase/reward.svg)](https://make.fun/bounty/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc)
 
-Entry for the [Letter to Your Future Self: One Crypto Lesson](https://make.fun/competitions/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc) bounty on [make.fun](https://make.fun/).
+Entry for the [Letter to Your Future Self: One Crypto Lesson](https://make.fun/bounty/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc) bounty on [make.fun](https://make.fun/).
 
 ## The letter
 
