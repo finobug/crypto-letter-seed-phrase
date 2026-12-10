@@ -18,7 +18,24 @@ LETTER = (
 )
 
 
+def validate(text):
+    """Gate check: the letter must be a non-empty, <=500-char letter that
+    opens with the future-self address and closes with the past-self sign-off.
+    Raises ValueError on any violation so a bad build fails loudly instead
+    of writing a bad entry."""
+    if not text:
+        raise ValueError("letter is empty")
+    if len(text) > 500:
+        raise ValueError(f"letter is {len(text)} characters, over the 500 limit")
+    if "Dear future me" not in text:
+        raise ValueError('letter must contain "Dear future me"')
+    if not text.endswith("- Past you"):
+        raise ValueError('letter must end with "- Past you"')
+    return text
+
+
 def main(argv):
+    validate(LETTER)
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR")
     if not out_dir and len(argv) > 1:
         out_dir = argv[1]
